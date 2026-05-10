@@ -1,0 +1,21 @@
+==============================================
+HOW TO ADD YOUR CV
+==============================================
+
+1. Rename your CV PDF to: cv.pdf
+
+2. Place it in THIS FOLDER: /public/cv.pdf
+   (right alongside this file)
+
+3. That's it! The portfolio will:
+   - Show a "Download CV" button that downloads cv.pdf
+   - Show a "View CV Online" button that displays cv.pdf in an iframe
+
+Example path: portfolio/public/cv.pdf
+
+Your 2 CVs from the uploaded files:
+- _Fresher_Android__Mai_Thế_Anh_-_0984182134.pdf
+- _EAUT__CV_Intern_Java_-_Mai_Thế_Anh_pdf.pdf
+
+Pick one (or combine them), rename it to cv.pdf and drop it here.
+==============================================
